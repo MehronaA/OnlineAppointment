@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\OnlineAppointment.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\OnlineAppointment.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\OnlineAppointment.Domain.AssemblyInfo.cs
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\OnlineAppointment.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\bin\Debug\net9.0\OnlineAppointment.Domain.deps.json
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\bin\Debug\net9.0\OnlineAppointment.Domain.dll
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\bin\Debug\net9.0\OnlineAppointment.Domain.pdb
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\OnlineAppointment.Domain.dll
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\refint\OnlineAppointment.Domain.dll
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\OnlineAppointment.Domain.pdb
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\ref\OnlineAppointment.Domain.dll

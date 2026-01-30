@@ -1,0 +1,1085 @@
+[
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.AppointmentController",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/admin/appointments",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Appointment.Commands.CreateAppointmentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.AppointmentController",
+    "Method": "GetItemAsync",
+    "RelativePath": "api/admin/appointments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.AppointmentController",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/admin/appointments/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.AppointmentController",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/admin/appointments/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Appointment.Commands.UpdateAppointmentCommand",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.AppointmentController",
+    "Method": "ChangeItemsAsync",
+    "RelativePath": "api/admin/appointments/change-status-{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.AppointmentController",
+    "Method": "GetItemsByDoctorIdAsync",
+    "RelativePath": "api/admin/appointments/get-by-doctorId-{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.Application.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/admin/auth",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Auth.Commands.LoginCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorScheduleExceptionController",
+    "Method": "GetItemAsync",
+    "RelativePath": "api/admin/doctor-schedule-exception",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorScheduleExceptionController",
+    "Method": "CreateItemAsync",
+    "RelativePath": "api/admin/doctor-schedule-exception",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorScheduleException.Commands.CreateDoctorScheduleExceptionCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorScheduleExceptionController",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/admin/doctor-schedule-exception/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorScheduleExceptionController",
+    "Method": "DeleteItemsAsync",
+    "RelativePath": "api/admin/doctor-schedule-exception/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorScheduleExceptionController",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/admin/doctor-schedule-exception/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorScheduleException.Commands.UpdateDoctorScheduleExceptionCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorWorkingHourController",
+    "Method": "GetItemsAsync",
+    "RelativePath": "api/admin/doctor-working-hour",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorWorkingHourController",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/admin/doctor-working-hour",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorWorkingHour.Command.CreateDoctorWorkinHourCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorWorkingHourController",
+    "Method": "GetItemById",
+    "RelativePath": "api/admin/doctor-working-hour/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorWorkingHourController",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/admin/doctor-working-hour/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorWorkingHour.Command.UpdateDoctorWorkingHourCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorWorkingHourController",
+    "Method": "DeleteItemsAsync",
+    "RelativePath": "api/admin/doctor-working-hour/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorWorkingHourController",
+    "Method": "ChangeItemsAsync",
+    "RelativePath": "api/admin/doctor-working-hour/change-status-{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorController",
+    "Method": "GetAllItemsAsync",
+    "RelativePath": "api/admin/doctors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorController",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/admin/doctors/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Admin.DoctorController",
+    "Method": "GetAllItemsAsync",
+    "RelativePath": "api/admin/doctors/by-specialtyId-{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.DoctorController",
+    "Method": "GetActiveItemsAsync",
+    "RelativePath": "api/client/doctors/active",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.DoctorController",
+    "Method": "GetAllItemsAsync",
+    "RelativePath": "api/client/doctors/by-specialtyId-{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.Specialty",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/client/specialties",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Specialties.Commands.CreateSpecialtyCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.Specialty",
+    "Method": "GetItemAsync",
+    "RelativePath": "api/client/specialties",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.Specialty",
+    "Method": "ChangeItemsAsync",
+    "RelativePath": "api/client/specialties/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Specialties.Commands.ChangeSpecialtyStatusCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.Specialty",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/client/specialties/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Specialties.Commands.UpdateSpecialtyCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.Specialty",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/client/specialties/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "Method": "GetAllItemsAsync",
+    "RelativePath": "api/doctors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/doctors",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Doctors.Commands.CreateDoctorCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/doctors/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "Method": "ChangeItemsAsync",
+    "RelativePath": "api/doctors/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Doctors.Commands.ChangeStatusCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/doctors/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Doctors.Commands.UpdateDoctorCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "Method": "GetActiveItemsAsync",
+    "RelativePath": "api/doctors/active",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "Method": "GetAllItemsAsync",
+    "RelativePath": "api/doctors/by-specialtyId-{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.AppointmentController",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/superadmin/appointments",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Appointment.Commands.CreateAppointmentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.AppointmentController",
+    "Method": "GetItemAsync",
+    "RelativePath": "api/superadmin/appointments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.AppointmentController",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/superadmin/appointments/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.AppointmentController",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/superadmin/appointments/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Appointment.Commands.UpdateAppointmentCommand",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.AppointmentController",
+    "Method": "ChangeItemsAsync",
+    "RelativePath": "api/superadmin/appointments/change-status-{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.AppointmentController",
+    "Method": "GetItemsByDoctorIdAsync",
+    "RelativePath": "api/superadmin/appointments/get-by-doctorId-{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/superadmin/auth",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Auth.Commands.LoginCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorScheduleExceptionController",
+    "Method": "GetItemAsync",
+    "RelativePath": "api/superadmin/doctor-schedule-exception",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorScheduleExceptionController",
+    "Method": "CreateItemAsync",
+    "RelativePath": "api/superadmin/doctor-schedule-exception",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorScheduleException.Commands.CreateDoctorScheduleExceptionCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorScheduleExceptionController",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/superadmin/doctor-schedule-exception/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorScheduleExceptionController",
+    "Method": "DeleteItemsAsync",
+    "RelativePath": "api/superadmin/doctor-schedule-exception/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorScheduleExceptionController",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/superadmin/doctor-schedule-exception/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorScheduleException.Commands.UpdateDoctorScheduleExceptionCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorSpecilatyController",
+    "Method": "GetItemAsync",
+    "RelativePath": "api/superadmin/doctor-specialties",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorSpecilatyController",
+    "Method": "CreateItemAsync",
+    "RelativePath": "api/superadmin/doctor-specialties",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorSpecialty.Commands.CreateDoctorSpecialtyCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorSpecilatyController",
+    "Method": "DeleteItemsAsync",
+    "RelativePath": "api/superadmin/doctor-specialties",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "DoctorId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "specialtyId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorWorkingHourController",
+    "Method": "GetItemsAsync",
+    "RelativePath": "api/superadmin/doctor-working-hour",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorWorkingHourController",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/superadmin/doctor-working-hour",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorWorkingHour.Command.CreateDoctorWorkinHourCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorWorkingHourController",
+    "Method": "GetItemById",
+    "RelativePath": "api/superadmin/doctor-working-hour/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorWorkingHourController",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/superadmin/doctor-working-hour/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.DoctorWorkingHour.Command.UpdateDoctorWorkingHourCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorWorkingHourController",
+    "Method": "DeleteItemsAsync",
+    "RelativePath": "api/superadmin/doctor-working-hour/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorWorkingHourController",
+    "Method": "ChangeItemsAsync",
+    "RelativePath": "api/superadmin/doctor-working-hour/change-status-{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.Specialty",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/superadmin/specialties",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Specialties.Commands.CreateSpecialtyCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.Specialty",
+    "Method": "GetItemAsync",
+    "RelativePath": "api/superadmin/specialties",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.Specialty",
+    "Method": "ChangeItemsAsync",
+    "RelativePath": "api/superadmin/specialties/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Specialties.Commands.ChangeSpecialtyStatusCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.Specialty",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/superadmin/specialties/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Specialties.Commands.UpdateSpecialtyCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.Specialty",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/superadmin/specialties/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.UserController",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/superadmin/users",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Admin.Commands.CreateUserCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.UserController",
+    "Method": "GetItemAsync",
+    "RelativePath": "api/superadmin/users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.UserController",
+    "Method": "GetItemByIdAsync",
+    "RelativePath": "api/superadmin/users/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.UserController",
+    "Method": "UpdateItemAsync",
+    "RelativePath": "api/superadmin/users/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Admin.Commands.UpdateUserCommand",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.UserController",
+    "Method": "DeleteItemsAsync",
+    "RelativePath": "api/superadmin/users/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.UserController",
+    "Method": "ChangeItemsAsync",
+    "RelativePath": "api/superadmin/users/change-status-{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\OnlineAppointment.Domain",
+    "\\OnlineAppointment.Domain\\Entities",
+    "\\OnlineAppointment.Infrastructure",
+    "\\OnlineAppointment.Infrastructure\\Persistance",
+    "\\OnlineAppointment.Infrastructure\\Persistance\\EntityConfigurations"
+  ],
+  "SelectedNode": "\\OnlineAppointment.sln",
+  "PreviewInSolutionExplorer": false
+}
