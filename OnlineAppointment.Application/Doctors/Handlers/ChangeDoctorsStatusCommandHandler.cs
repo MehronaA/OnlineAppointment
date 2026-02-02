@@ -24,15 +24,15 @@ namespace OnlineAppointment.Application.Doctors.Handlers
             try { 
             await doctorRepository.ChangeStatus(command.Id, command.IsActive);
             await unitOfWork.SaveChanges();
+            var resultOfMapping = idCheck.ToDTO();
+            return Result<DoctorResponseDTO>.Ok(resultOfMapping);
             }
             catch (Exception ex)
             {
                 return Result<DoctorResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            var resultOfMapping = idCheck.ToDTO();  
-
-            return Result<DoctorResponseDTO>.Ok(resultOfMapping);
+            
 
         }
     }

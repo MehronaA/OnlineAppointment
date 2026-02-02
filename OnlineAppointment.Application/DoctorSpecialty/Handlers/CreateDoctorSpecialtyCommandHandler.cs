@@ -41,15 +41,15 @@ namespace OnlineAppointment.Application.DoctorSpecialty.Handlers
             try { 
             await doctorSpecialtyRepository.CreateItemAsync(entity);
             await unitOfWork.SaveChanges();
+            var createDbResponse = await doctorSpecialtyRepository.GetCreatedItemAscyn(command.ToEntity());
+            return Result<DoctorSpecialtyResponseDTO>.Ok(command.ToDto(createDbResponse.doctorName, createDbResponse.specialtyName));
             }
             catch (Exception ex)
             {
                 return Result<DoctorSpecialtyResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            var createDbResponse= await doctorSpecialtyRepository.GetCreatedItemAscyn(command.ToEntity());
-
-            return Result<DoctorSpecialtyResponseDTO>.Ok(command.ToDto(createDbResponse.doctorName, createDbResponse.specialtyName));
+            
 
         }
     }

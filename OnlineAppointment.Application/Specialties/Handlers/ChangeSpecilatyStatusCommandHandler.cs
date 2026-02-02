@@ -26,13 +26,14 @@ namespace OnlineAppointment.Application.Specialties.Handlers
             try { 
             await specialtyRepository.ChangeStatusAsync(command.Id, command.IsActive);
             await unitOfWork.SaveChanges();
+            return Result<SpecialtyResponseDTO>.Ok(itemExists.ToDTO());
+
             }
             catch (Exception ex)
             {
                 return Result<SpecialtyResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            return Result<SpecialtyResponseDTO>.Ok(itemExists.ToDTO());
 
         }
     }

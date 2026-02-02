@@ -23,13 +23,14 @@ namespace OnlineAppointment.Application.DoctorWorkingHour.Handlers
             try { 
             await doctorWorkingHourRepository.DeleteItemAsync(command.Id);
             await unitOfWork.SaveChanges();
+            return Result<string>.Ok("Item deleted successfully");
+
             }
             catch (Exception ex)
             {
                 return Result<string>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            return Result<string>.Ok("Item deleted successfully");
         }
     }
 }

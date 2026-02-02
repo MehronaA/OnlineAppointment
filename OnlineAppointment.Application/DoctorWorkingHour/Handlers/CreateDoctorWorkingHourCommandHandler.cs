@@ -35,12 +35,13 @@ namespace OnlineAppointment.Application.DoctorWorkingHour.Handlers
             try { 
             await doctorWorkingHourRepository.CreateItemAsync(entity);
             await unitOfWork.SaveChanges();
+            return Result<DoctorWorkingHourResponseDTO>.Ok(entity.ToDto());
+
             }
             catch (Exception ex)
             {
                 return Result<DoctorWorkingHourResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
-            return Result<DoctorWorkingHourResponseDTO>.Ok(entity.ToDto());
 
         }
     }

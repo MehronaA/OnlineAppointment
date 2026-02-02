@@ -25,6 +25,8 @@ namespace OnlineAppointment.Application.Doctors.Handlers
             try { 
             await doctorRepository.CreateItemAsync(entity);
             await unitOfWork.SaveChanges();
+            return Result<DoctorResponseDTO>.Ok(entity.ToDTO(), null);
+
             }
             catch (Exception ex)
             {
@@ -32,7 +34,6 @@ namespace OnlineAppointment.Application.Doctors.Handlers
             }
 
 
-            return Result<DoctorResponseDTO>.Ok(entity.ToDTO(), null);
 
         }
     }

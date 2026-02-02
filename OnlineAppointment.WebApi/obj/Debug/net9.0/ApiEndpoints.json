@@ -447,7 +447,7 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorController",
     "Method": "GetAllItemsAsync",
     "RelativePath": "api/doctors",
     "HttpMethod": "GET",
@@ -457,7 +457,7 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorController",
     "Method": "CreateItemsAsync",
     "RelativePath": "api/doctors",
     "HttpMethod": "POST",
@@ -473,7 +473,7 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorController",
     "Method": "GetItemByIdAsync",
     "RelativePath": "api/doctors/{id}",
     "HttpMethod": "GET",
@@ -489,7 +489,7 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorController",
     "Method": "UpdateItemAsync",
     "RelativePath": "api/doctors/{id}",
     "HttpMethod": "PUT",
@@ -510,7 +510,7 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorController",
     "Method": "GetActiveItemsAsync",
     "RelativePath": "api/doctors/active",
     "HttpMethod": "GET",
@@ -520,7 +520,7 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorController",
     "Method": "GetAllItemsAsync",
     "RelativePath": "api/doctors/by-specialtyId-{id}",
     "HttpMethod": "GET",
@@ -536,7 +536,7 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "OnlineAppointment.WebApi.Controllers.DoctorController",
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.SuperAdmin.DoctorController",
     "Method": "ChangeItemsAsync",
     "RelativePath": "api/doctors/change-status/{id}",
     "HttpMethod": "PATCH",

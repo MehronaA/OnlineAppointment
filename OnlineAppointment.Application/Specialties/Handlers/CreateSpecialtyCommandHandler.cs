@@ -30,12 +30,13 @@ namespace OnlineAppointment.Application.Specialties.Handlers
             try { 
             await specialtyRepository.CreateItemAsync(entity);
             await unitOfWork.SaveChanges();
+            return Result<SpecialtyResponseDTO>.Ok(entity.ToDTO(), null);
+
             }
             catch (Exception ex)
             {
                 return Result<SpecialtyResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
-            return Result<SpecialtyResponseDTO>.Ok(entity.ToDTO(), null);
 
             
         }

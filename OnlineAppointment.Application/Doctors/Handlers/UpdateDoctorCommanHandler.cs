@@ -29,13 +29,14 @@ namespace OnlineAppointment.Application.Doctors.Handlers
             try { 
             await doctorRepository.UpdateItemAsync(command.Id, command.FullName);
             await unitOfWork.SaveChanges();
+            return Result<DoctorResponseDTO>.Ok(itemExists.ToDTO());
+
             }
             catch (Exception ex)
             {
                 return Result<DoctorResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            return Result<DoctorResponseDTO>.Ok(itemExists.ToDTO());
         }
     }
 }

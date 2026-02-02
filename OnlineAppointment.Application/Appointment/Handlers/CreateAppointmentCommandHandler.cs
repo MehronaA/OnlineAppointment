@@ -85,13 +85,14 @@ namespace OnlineAppointment.Application.Appointment.Handlers
             {
                 await appointmentRepository.CreateItemAsync(entity);
                 await unitOfWork.SaveChanges();
+                return Result<AppointmentResponseDTO>.Ok(entity.ToDTO());
+
             }
             catch
             {
                 return Result<AppointmentResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            return Result<AppointmentResponseDTO>.Ok(entity.ToDTO());
 
         }
     }

@@ -24,13 +24,14 @@ namespace OnlineAppointment.Application.Appointment.Handlers
             try { 
             await appointmentRepository.ChangeItemStatus(command.Id, command.Status);
             await unitOfWork.SaveChanges();
+            return Result<AppointmentResponseDTO>.Ok(itemExist.ToDTO());
+
             }
             catch (Exception ex)
             {
                 return Result<AppointmentResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            return Result<AppointmentResponseDTO>.Ok(itemExist.ToDTO());
         }
     }
 }

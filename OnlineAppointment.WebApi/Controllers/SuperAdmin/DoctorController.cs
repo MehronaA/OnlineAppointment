@@ -8,7 +8,7 @@ using OnlineAppointment.Application.Doctors.Queries;
 using OnlineAppointment.Application.Interfaces;
 using OnlineAppointment.Domain.Interfaces;
 
-namespace OnlineAppointment.WebApi.Controllers
+namespace OnlineAppointment.WebApi.Controllers.SuperAdmin
 {
     [ApiController]
     [Route("api/doctors")]

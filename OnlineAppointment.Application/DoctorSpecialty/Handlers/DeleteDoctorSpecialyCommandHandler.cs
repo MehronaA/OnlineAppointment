@@ -21,13 +21,14 @@ namespace OnlineAppointment.Application.DoctorSpecialty.Handlers
             try { 
             await doctorSpecialtyRepository.DeleteItemAsync(entity);
             await unitOfWork.SaveChanges();
+            return Result<string>.Ok(null, "Deleted successfully");
+
             }
             catch (Exception ex)
             {
                 return Result<string>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            return Result<string>.Ok(null, "Deleted successfully");
         }
     }
 }

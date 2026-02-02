@@ -1,6 +1,12 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\OnlineAppointment.Application",
+    "\\OnlineAppointment.Application\\Appointment",
+    "\\OnlineAppointment.Application\\Specialties",
+    "\\Test",
+    "\\Test\\Appointment"
   ],
+  "SelectedNode": "\\Test",
   "PreviewInSolutionExplorer": false
 }

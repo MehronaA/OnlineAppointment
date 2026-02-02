@@ -22,13 +22,14 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Handlers
             try { 
             await doctorScheduleExceptionRepository.DeleteItemAsync(command.Id);
             await unitOfWork.SaveChanges();
+            return Result<string>.Ok("Exception deleted successfully");
+
             }
             catch (Exception ex)
             {
                 return Result<string>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            return Result<string>.Ok("Exception deleted successfully");
 
 
         }

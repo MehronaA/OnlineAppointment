@@ -23,12 +23,13 @@ namespace OnlineAppointment.Application.Admin.Handlers
             try { 
             await userRepository.DeleteItemAsync(item);
             await unitOfWork.SaveChanges();
+            return Result<string>.Ok("Deleted!");
+
             }
             catch (Exception ex)
             {
                 return Result<string>.Fail("Internal server error", ErrorType.Internal);
             }
-            return Result<string>.Ok("Deleted!");
 
         }
     }

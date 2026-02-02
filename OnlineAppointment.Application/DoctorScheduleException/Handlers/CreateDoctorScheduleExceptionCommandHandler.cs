@@ -77,13 +77,14 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Handlers
             {
                 await doctorScheduleExceptionRepository.CreateItemAsync(entity);
                 await unitOfWork.SaveChanges();
+                return Result<DoctorScheduleExceptionResponseDTO>.Ok(entity.ToDTO());
+
             }
             catch
             {
                 return Result<DoctorScheduleExceptionResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
 
-            return Result<DoctorScheduleExceptionResponseDTO>.Ok(entity.ToDTO());
 
         }
         }

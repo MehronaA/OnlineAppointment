@@ -48,12 +48,13 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Handlers
             try { 
             await doctorScheduleExceptionRepository.UpdateItemAsync(command.ToEntity());
             await unitOfWork.SaveChanges();
+            return Result<DoctorScheduleExceptionResponseDTO>.Ok(exceptionExists.ToDTO());
+
             }
             catch (Exception ex)
             {
                 return Result<DoctorScheduleExceptionResponseDTO>.Fail("Internal server error", ErrorType.Internal);
             }
-            return Result<DoctorScheduleExceptionResponseDTO>.Ok(exceptionExists.ToDTO());
            
             
         }
