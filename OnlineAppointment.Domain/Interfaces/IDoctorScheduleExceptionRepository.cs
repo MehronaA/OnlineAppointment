@@ -11,6 +11,7 @@ namespace OnlineAppointment.Domain.Interfaces
     {
         Task<List<DoctorScheduleExceptions>> GetAllItemsAsync();
         Task<DoctorScheduleExceptions?> GetItemByIdAsync(Guid id);
+        Task<DoctorScheduleExceptions?> GetItemByDoctorId(Guid doctorId,DateOnly date);
         Task<DoctorScheduleExceptions?> CheckDuplicateByDate(Guid doctorId ,DateOnly date);
         Task CreateItemAsync(DoctorScheduleExceptions doctorScheduleExceptions);
         Task UpdateItemAsync(DoctorScheduleExceptions doctorScheduleExceptions);

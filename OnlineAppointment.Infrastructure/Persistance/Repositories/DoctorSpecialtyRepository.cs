@@ -22,10 +22,10 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
             
         }
 
-        public async Task DeleteItemAsync(DoctorSpecialties doctorSpecialties)
+        public Task DeleteItemAsync(DoctorSpecialties doctorSpecialties)
         {
             context.Remove(doctorSpecialties);
-            return;
+            return Task.CompletedTask;
 
         }
 

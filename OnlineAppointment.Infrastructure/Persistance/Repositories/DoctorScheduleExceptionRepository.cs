@@ -48,6 +48,11 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
             }).ToListAsync();
         }
 
+        public async Task<DoctorScheduleExceptions?> GetItemByDoctorId(Guid doctorId, DateOnly date)
+        {
+            return await context.DoctorScheduleExceptions.FirstOrDefaultAsync(dse => dse.DoctorId == doctorId && dse.Date == date);
+        }
+
         public async Task<DoctorScheduleExceptions?> GetItemByIdAsync(Guid id)
         {
             return await context.DoctorScheduleExceptions.FindAsync(id);

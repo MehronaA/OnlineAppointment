@@ -337,6 +337,43 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.AppointmentController",
+    "Method": "CreateItemsAsync",
+    "RelativePath": "api/client/appointments",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "OnlineAppointment.Application.Appointment.Commands.CreateAppointmentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.AppointmentController",
+    "Method": "GetSlotsAsync",
+    "RelativePath": "api/client/appointments/slots/{doctorId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "doctorId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "date",
+        "Type": "System.DateOnly",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "OnlineAppointment.WebApi.Controllers.Client.DoctorController",
     "Method": "GetActiveItemsAsync",
     "RelativePath": "api/client/doctors/active",

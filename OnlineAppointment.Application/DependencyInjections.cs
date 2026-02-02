@@ -81,6 +81,8 @@ namespace OnlineAppointment.Application
 
             services.AddScoped<ICommandHandler<UpdateAppointmentCommand, Result<AppointmentResponseDTO>>, UpdateAppointmentCommandHandler>();
 
+            services.AddScoped<IQueryHandler<GetSlotsByDoctorIdAndDateQuery, Result<List<SlotResponseDTO>>>, GetSlotsByDoctorIdAndDateQueryHandler>();
+
             //Doctors
             services.AddScoped<ICommandHandler<ChangeStatusCommand, Result<DoctorResponseDTO>>, ChangeDoctorsStatusCommandHandler>();
 

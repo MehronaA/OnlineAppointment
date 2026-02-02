@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnlineAppointment.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+302d058fc495c7931cee43ba3d81962a25d6a9a0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+275a97e3c477f17cd81171e3f296eebddf455f2f")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnlineAppointment.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnlineAppointment.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
