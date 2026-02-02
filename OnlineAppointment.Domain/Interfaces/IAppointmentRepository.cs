@@ -14,7 +14,7 @@ namespace OnlineAppointment.Domain.Interfaces
         Task<Appointments?> GetItemByIdAsync(Guid id);
         Task<List<Appointments>> GetItemByDoctorIdAsync(Guid doctorId);
         Task CreateItemAsync(Appointments appointment);
-        Task<bool> AppointmentConflictAsync(Appointments appointments);
+        Task<bool> AppointmentConflictAsync(Appointments appointments, Guid? excludeAppointmentId = null);
         Task ChangeItemStatus(Guid id, AppointmentStatus status);
         Task UpdateItemAsync(Appointments appointment);
         Task DeleteItemAsync(Appointments appointment);

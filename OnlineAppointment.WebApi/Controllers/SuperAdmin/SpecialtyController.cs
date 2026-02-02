@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using OnlineAppointment.Application.Common.Results;
 using OnlineAppointment.Application.Doctors.Commands;
 using OnlineAppointment.Application.DoctorScheduleException.Queries;
@@ -9,22 +10,22 @@ using OnlineAppointment.Application.Specialties.Commands;
 using OnlineAppointment.Application.Specialties.DTOs;
 using OnlineAppointment.Application.Specialties.Queries;
 
-namespace OnlineAppointment.WebApi.Controllers.Client
+namespace OnlineAppointment.WebApi.Controllers.SuperAdmin
 {
     [ApiController]
-    [Route("api/client/specialties")]
-    [ApiExplorerSettings(GroupName = "client")]
-
-    public class Specialty(
-        ICommandHandler<ChangeSpecialtyStatusCommand,Result<SpecialtyResponseDTO>> changeStatus,
-        ICommandHandler<CreateSpecialtyCommand,Result<SpecialtyResponseDTO>> createItem,
-        ICommandHandler<UpdateSpecialtyCommand,Result<SpecialtyResponseDTO>> updateItem,
-        IQueryHandler<GetSpecialtyByIdQuery,Result<SpecialtyResponseDTO>> getById,
-        IQueryHandler<GetSpecialtiesQuery,Result<List<SpecialtyResponseDTO>>> getItems
-        ):ControllerBase
+    [Route("api/superadmin/specialties")]
+    [ApiExplorerSettings(GroupName = "superAdmin")]
+    [Authorize(Roles = "SuperAdmin")]
+    public class SpecialtyController(
+        ICommandHandler<ChangeSpecialtyStatusCommand, Result<SpecialtyResponseDTO>> changeStatus,
+        ICommandHandler<CreateSpecialtyCommand, Result<SpecialtyResponseDTO>> createItem,
+        ICommandHandler<UpdateSpecialtyCommand, Result<SpecialtyResponseDTO>> updateItem,
+        IQueryHandler<GetSpecialtyByIdQuery, Result<SpecialtyResponseDTO>> getById,
+        IQueryHandler<GetSpecialtiesQuery, Result<List<SpecialtyResponseDTO>>> getItems
+        ) : ControllerBase
     {
-        [HttpPatch("{id:int}")]
-        public async Task<IActionResult> ChangeItemsAsync([FromRoute] int id, ChangeSpecialtyStatusCommand command)
+        [HttpPatch("change-status/{id:int}")]
+        public async Task<IActionResult> ChangeItemsAsync([FromRoute] int id, [FromBody]ChangeSpecialtyStatusCommand command)
         {
             command.Id = id;
             var result = await changeStatus.HandleAsync(command);
@@ -93,5 +94,5 @@ namespace OnlineAppointment.WebApi.Controllers.Client
         }
     }
 
-    }
+}
 

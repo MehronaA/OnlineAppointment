@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnlineAppointment.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20130f4722c6f9b2313f06214fa7f532877bb79c")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnlineAppointment.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnlineAppointment.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

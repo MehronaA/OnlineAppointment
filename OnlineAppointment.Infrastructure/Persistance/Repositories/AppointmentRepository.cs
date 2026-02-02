@@ -13,7 +13,7 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
 {
     public class AppointmentRepository(ApplicationDbContext context) : IAppointmentRepository
     {
-        public async Task<bool> AppointmentConflictAsync(Appointments appointments)
+        public async Task<bool> AppointmentConflictAsync(Appointments appointments, Guid? excludeAppointmentId = null)
         {
             var hasConflict = await context.Appointments
                 .AsNoTracking()
@@ -21,8 +21,9 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
                     a.DoctorId == appointments.DoctorId &&
                     a.Date == appointments.Date &&
                     a.Status != AppointmentStatus.Cancelled &&
+            (excludeAppointmentId == null || a.Id != excludeAppointmentId)&&
                     appointments.TimeFrom < a.TimeTo &&
-                    appointments.TimeTo > a.TimeFrom);
+                    appointments.TimeTo > a.TimeFrom );
             return hasConflict;
         }
 
@@ -42,7 +43,6 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
         public async Task DeleteItemAsync(Appointments appointment)
         {
             context.Remove(appointment);
-            await context.SaveChangesAsync();
             return;
         }
 

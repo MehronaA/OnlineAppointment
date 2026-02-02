@@ -15,3 +15,4 @@ C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Infrastructure\obj\Deb
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Infrastructure\obj\Debug\net9.0\refint\OnlineAppointment.Infrastructure.dll
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Infrastructure\obj\Debug\net9.0\OnlineAppointment.Infrastructure.pdb
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Infrastructure\obj\Debug\net9.0\ref\OnlineAppointment.Infrastructure.dll
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Infrastructure\obj\Debug\net9.0\OnlineAppointment.Infrastructure.sourcelink.json

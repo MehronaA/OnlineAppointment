@@ -9,3 +9,4 @@ C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\refint\OnlineAppointment.Domain.dll
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\OnlineAppointment.Domain.pdb
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\ref\OnlineAppointment.Domain.dll
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.Domain\obj\Debug\net9.0\OnlineAppointment.Domain.sourcelink.json

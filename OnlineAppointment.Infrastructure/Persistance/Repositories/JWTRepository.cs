@@ -30,7 +30,7 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
 
             var claims = new List<Claim>
         {
-            new(ClaimTypes.NameIdentifier, user.Id.ToString()),
+            new(ClaimTypes.Name, user.Id.ToString()),
             new(ClaimTypes.MobilePhone, user.PhoneNumber),
             new(ClaimTypes.Role, user.Status.ToString())
         };

@@ -13,24 +13,31 @@ namespace OnlineAppointment.Application.Appointment.Validators
     {
         public ValidationResult Validate(UpdateAppointmentCommand instance)
         {
-            var validationResult = new ValidationResult();
+            var result = new ValidationResult();
 
             if (instance.Id == Guid.Empty)
-                validationResult.AddError("Invalid id");
+                result.AddError("Invalid id");
 
-            if (instance.Date < DateOnly.FromDateTime(DateTime.Today))
-                validationResult.AddError("The date cannot be less than today's.");
+            var today = DateOnly.FromDateTime(DateTime.Now);
+
+            if (instance.Date < today)
+                result.AddError("The date cannot be in the past.");
 
             if (instance.Date == DateOnly.MaxValue)
-                validationResult.AddError("Invalid date");
-
-            //if (instance.TimeFrom >= instance.TimeTo)
-            //    validationResult.AddError("Time from cannot be greater than time to");
+                result.AddError("Invalid date");
 
             if (instance.TimeFrom == TimeOnly.MinValue || instance.TimeFrom == TimeOnly.MaxValue)
-                //|| instance.TimeTo == TimeOnly.MaxValue || instance.TimeTo == TimeOnly.MinValue)
-                validationResult.AddError("Wrong Time");
-            return validationResult;
+                result.AddError("Wrong time.");
+
+            if (instance.Date == today)
+            {
+                var nowTime = TimeOnly.FromDateTime(DateTime.Now);
+
+                if (instance.TimeFrom <= nowTime)
+                    result.AddError("You cannot set appointment time in the past (time already passed).");
+            }
+
+            return result;
         }
     }
 }

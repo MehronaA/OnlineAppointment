@@ -19,7 +19,7 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
                 Where(dse =>dse.DoctorId==docotorId && dse.Date == date).FirstOrDefaultAsync();
         }
 
-        public async Task<DoctorScheduleExceptions> CreateItemAsync(DoctorScheduleExceptions doctorScheduleExceptions)
+        public async Task CreateItemAsync(DoctorScheduleExceptions doctorScheduleExceptions)
         {
             await context.AddAsync(doctorScheduleExceptions);
             return;

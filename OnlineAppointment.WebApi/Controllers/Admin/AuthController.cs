@@ -5,7 +5,7 @@ using OnlineAppointment.Application.Auth.Commands;
 using OnlineAppointment.Application.Common.Results;
 using OnlineAppointment.Application.Interfaces;
 
-namespace OnlineAppointment.Application.Controllers
+namespace OnlineAppointment.WebApi.Controllers.Admin
 { 
     [ApiController]
     [Route("api/admin/auth")]

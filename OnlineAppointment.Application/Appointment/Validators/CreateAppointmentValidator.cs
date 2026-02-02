@@ -13,42 +13,51 @@ namespace OnlineAppointment.Application.Appointment.Validators
     {
         public ValidationResult Validate(CreateAppointmentCommand instance)
         {
-            var validationResult= new ValidationResult();
+            var result = new ValidationResult();
 
             if (instance.DoctorId == Guid.Empty)
-                validationResult.AddError("Doctor id is required");
+                result.AddError("Doctor id is required");
 
             if (string.IsNullOrWhiteSpace(instance.FullName))
-                validationResult.AddError("Full name is required");
-
-            if (instance.FullName.Trim().Length < 5)
-                validationResult.AddError("Full name must be longer");
-
-            if (instance.FullName.Trim().Length > 250)
-                validationResult.AddError("Full name is too long");
+            {
+                result.AddError("Full name is required");
+            }
+            else
+            {
+                var fullName = instance.FullName.Trim();
+                if (fullName.Length < 5)
+                    result.AddError("Full name must be at least 5 characters");
+                if (fullName.Length > 250)
+                    result.AddError("Full name is too long (max 250 characters)");
+            }
 
             if (string.IsNullOrWhiteSpace(instance.PhoneNumber))
-                validationResult.AddError("Phone number is required");
+            {
+                result.AddError("Phone number is required");
+            }
+            else
+            {
+                var phone = instance.PhoneNumber.Trim();
+                if (phone.Length < 7 || phone.Length > 30)
+                    result.AddError("Invalid phone number length");
+            }
 
-            if (instance.PhoneNumber.Trim().Length < 7)
-                validationResult.AddError("Invalid phone number");
-
-            if (instance.PhoneNumber.Trim().Length > 30)
-                validationResult.AddError("Invalid phone number");
-
-            if (instance.Date < DateOnly.FromDateTime(DateTime.Today))
-                validationResult.AddError("The date cannot be less than today's.");
-
-            if (instance.Date == DateOnly.MaxValue)
-                validationResult.AddError("Invalid date");
-
-            //if (instance.TimeFrom >= instance.TimeTo)
-            //    validationResult.AddError("Time from cannot be greater than time to");
+            var today = DateOnly.FromDateTime(DateTime.Now); 
+            if (instance.Date < today)
+                result.AddError("The date cannot be in the past.");
 
             if (instance.TimeFrom == TimeOnly.MinValue || instance.TimeFrom == TimeOnly.MaxValue)
-               // || instance.TimeTo == TimeOnly.MaxValue || instance.TimeTo == TimeOnly.MinValue)
-                validationResult.AddError("Wrong Time");
-            return validationResult;
+                result.AddError("Wrong time.");
+
+            if (instance.Date == today)
+            {
+                var nowTime = TimeOnly.FromDateTime(DateTime.Now);
+
+                if (instance.TimeFrom <= nowTime)
+                    result.AddError("You cannot book an appointment in the past (time already passed).");
+            }
+
+            return result;
         }
     }
 }

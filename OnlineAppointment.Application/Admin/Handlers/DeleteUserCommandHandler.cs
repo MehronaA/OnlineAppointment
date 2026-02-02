@@ -26,7 +26,7 @@ namespace OnlineAppointment.Application.Admin.Handlers
             }
             catch (Exception ex)
             {
-                return Result<UserResponseDTO>.Fail("Internal server error", ErrorType.Internal);
+                return Result<string>.Fail("Internal server error", ErrorType.Internal);
             }
             return Result<string>.Ok("Deleted!");
 

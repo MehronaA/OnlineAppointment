@@ -24,7 +24,7 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Handlers
             if (!validationResult.IsValid)
                 return Result<DoctorScheduleExceptionResponseDTO>.Fail(string.Join("; ", validationResult.Errors.Select(e => e)), ErrorType.Validation);
 
-            var exceptionExists = await doctorScheduleExceptionRepository.GetItemByIdAsync(command.Id.Value);
+            var exceptionExists = await doctorScheduleExceptionRepository.GetItemByIdAsync(command.Id);
             if (exceptionExists is null)
                 return Result<DoctorScheduleExceptionResponseDTO>.Fail("Exception not found", ErrorType.NotFound);
 

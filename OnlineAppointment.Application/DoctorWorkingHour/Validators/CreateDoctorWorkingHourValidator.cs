@@ -20,7 +20,7 @@ namespace OnlineAppointment.Application.DoctorWorkingHour.Validators
                 validationResult.AddError("DoctorId is empty");
             if (instance.TimeFrom >= instance.TimeTo)
                 validationResult.AddError("Time from cannot be greater than time to");
-            if (instance.TimeFrom == TimeOnly.MinValue || instance.TimeFrom == TimeOnly.MinValue
+            if (instance.TimeFrom == TimeOnly.MinValue || instance.TimeFrom == TimeOnly.MaxValue
                 || instance.TimeTo == TimeOnly.MaxValue || instance.TimeTo == TimeOnly.MinValue)
                 validationResult.AddError("Wrong Time");
             if (instance.BreakTimeFrom >= instance.BreakTimeTo)

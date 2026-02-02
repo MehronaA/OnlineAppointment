@@ -19,7 +19,7 @@ namespace OnlineAppointment.Domain.Entities
         public TimeOnly TimeTo { get; set; }
         public AppointmentStatus Status {get;set;}
         public DateTimeOffset CreatedAt { get; set; }
-
+        
         public Doctors Doctors { get; set; } = null!;
     }
 }

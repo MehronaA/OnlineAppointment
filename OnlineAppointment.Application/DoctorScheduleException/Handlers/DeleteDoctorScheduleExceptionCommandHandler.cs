@@ -25,7 +25,7 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Handlers
             }
             catch (Exception ex)
             {
-                return Result<DoctorScheduleExceptionResponseDTO>.Fail("Internal server error", ErrorType.Internal);
+                return Result<string>.Fail("Internal server error", ErrorType.Internal);
             }
 
             return Result<string>.Ok("Exception deleted successfully");

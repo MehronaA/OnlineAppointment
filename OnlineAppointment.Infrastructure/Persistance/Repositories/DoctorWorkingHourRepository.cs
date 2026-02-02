@@ -22,7 +22,7 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
 
         public async Task<DoctorWorkingHours?> CheckingTheWorkingHourByDate(Guid doctorId, DateOnly date)
         {
-            return await context.DoctorWorkingHours.Where(dwh => dwh.DoctorId == doctorId && dwh.DayOfWeek == date.DayOfWeek).FirstOrDefaultAsync();
+            return await context.DoctorWorkingHours.Where(dwh => dwh.DoctorId == doctorId && dwh.DayOfWeek == date.DayOfWeek && dwh.IsActive).FirstOrDefaultAsync();
         }
 
         public async Task CreateItemAsync(DoctorWorkingHours doctorWorkingHours)
@@ -36,7 +36,6 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
         {
             var item = await context.DoctorWorkingHours.FindAsync(id);
             context.DoctorWorkingHours.Remove(item!);
-            await context.SaveChangesAsync();
             return;
         }
 

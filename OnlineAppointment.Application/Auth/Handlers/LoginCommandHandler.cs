@@ -29,7 +29,7 @@ namespace OnlineAppointment.Application.Auth.Handlers
 
             var verify = jWTService.PasswordCheck(command.Password, user.PasswordHash);
             if (!verify)
-                return Result<string>.Fail("Phone number or password incorrect");
+                return Result<string>.Fail("Phone number or password incorrect",ErrorType.Conflict);
             
             if (!user.IsActive)
                 return Result<string>.Fail("Your account has been blocked. Please contact to administrator", ErrorType.Conflict);

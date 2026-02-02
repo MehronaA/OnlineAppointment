@@ -26,7 +26,7 @@ namespace OnlineAppointment.Application.DoctorWorkingHour.Handlers
             }
             catch (Exception ex)
             {
-                return Result<DoctorWorkingHourResponseDTO>.Fail("Internal server error", ErrorType.Internal);
+                return Result<string>.Fail("Internal server error", ErrorType.Internal);
             }
 
             return Result<string>.Ok("Item deleted successfully");

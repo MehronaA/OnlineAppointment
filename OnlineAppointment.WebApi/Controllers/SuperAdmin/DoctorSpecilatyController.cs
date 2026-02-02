@@ -7,6 +7,7 @@ using OnlineAppointment.Application.DoctorSpecialty.Commands;
 using OnlineAppointment.Application.DoctorSpecialty.DTOs;
 using OnlineAppointment.Application.DoctorSpecialty.Queries;
 using OnlineAppointment.Application.Interfaces;
+using OnlineAppointment.Domain.Entities;
 
 namespace OnlineAppointment.WebApi.Controllers.SuperAdmin
 {
@@ -42,9 +43,13 @@ namespace OnlineAppointment.WebApi.Controllers.SuperAdmin
         }
 
         [HttpDelete]
-        public async Task<IActionResult> DeleteItemsAsync(Guid DoctorId, Guid specialtyId)
+        public async Task<IActionResult> DeleteItemsAsync([FromQuery]Guid DoctorId,[FromQuery] int specialtyId)
         {
-            var result = await deleteItem.HandleAsync(new DeleteDoctorSpecialtyCommand { });
+            var result = await deleteItem.HandleAsync(new DeleteDoctorSpecialtyCommand
+            {
+                DoctorId = DoctorId,
+                SpecialtyId = specialtyId
+            });
 
             if (!result.IsSuccess)
                 return HandleError(result);

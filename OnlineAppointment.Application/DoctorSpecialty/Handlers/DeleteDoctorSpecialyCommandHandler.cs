@@ -24,7 +24,7 @@ namespace OnlineAppointment.Application.DoctorSpecialty.Handlers
             }
             catch (Exception ex)
             {
-                return Result<DoctorSpecialtyResponseDTO>.Fail("Internal server error", ErrorType.Internal);
+                return Result<string>.Fail("Internal server error", ErrorType.Internal);
             }
 
             return Result<string>.Ok(null, "Deleted successfully");

@@ -15,12 +15,7 @@ namespace OnlineAppointment.WebApi.Controllers.Client
     [ApiExplorerSettings(GroupName = "client")]
 
     public class DoctorController(IQueryHandler<GetActiveDoctorQuery, Result<List<DoctorResponseDTO>>> getActiveItemsAsync,
-        IQueryHandler<GetDoctorByIdQuery,Result<DoctorResponseDTO>> getItemById,
-        IQueryHandler<GetDoctorQuery,Result<List<DoctorResponseDTO>>> getAllItems,
-        IQueryHandler<GetDoctorsBySpecialtyQuery,Result<List<DoctorResponseDTO>>> getItemsBySpecialty,
-        ICommandHandler<ChangeStatusCommand,Result<DoctorResponseDTO>> changeStatus,
-        ICommandHandler<CreateDoctorCommand,Result<DoctorResponseDTO>> createItem,
-        ICommandHandler<UpdateDoctorCommand,Result<DoctorResponseDTO>> updateItem
+        IQueryHandler<GetDoctorsBySpecialtyQuery,Result<List<DoctorResponseDTO>>> getItemsBySpecialty
         ):ControllerBase
     {
         [HttpGet("active")]

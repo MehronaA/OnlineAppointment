@@ -14,7 +14,7 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Commands
     public class UpdateDoctorScheduleExceptionCommand:ICommand<Result<DoctorScheduleExceptionResponseDTO>>
     {
         [JsonIgnore]
-        public Guid? Id { get; set; }
+        public Guid Id { get; set; }
         public Guid? DoctorId { get; set; }
         public DateOnly? Date { get; set; }
         public ScheduleExceptionType? Type { get; set; }

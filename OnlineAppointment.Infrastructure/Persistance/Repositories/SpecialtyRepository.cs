@@ -12,12 +12,11 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
 {
     public class SpecialtyRepository(ApplicationDbContext context) : ISpecialtyRepository
     {
-        public async Task<Specialties> ChangeStatusAsync(int id, bool status)
+        public async Task ChangeStatusAsync(int id, bool status)
         {
             var item = await context.Specialties.FindAsync(id);
             item!.IsActive = status;
-            await context.SaveChangesAsync();
-            return item;
+            return ;
         }
 
         public async Task CreateItemAsync(Specialties specialties)
@@ -29,7 +28,6 @@ namespace OnlineAppointment.Infrastructure.Persistance.Repositories
         public async Task DeleteItemAsync(Specialties specialties)
         {
             context.Specialties.Remove(specialties); 
-            await context.SaveChangesAsync();
             return;
         }
 

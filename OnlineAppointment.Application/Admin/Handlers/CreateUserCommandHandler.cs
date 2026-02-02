@@ -34,11 +34,11 @@ namespace OnlineAppointment.Application.Admin.Handlers
                 var doctorExists = await doctorRepository.GetItemByIdAsync(command.DoctorId.Value);
                 if (doctorExists is null)
                     return Result<UserResponseDTO>.Fail("Doctor not found");
+                var doctorHasAccount = await userRepository.GetUserByDoctorId(command.DoctorId.Value);
+                if (doctorHasAccount is not null)
+                    return Result<UserResponseDTO>.Fail("Doctor already has acoount");
             }
 
-            var doctorHasAccount = await userRepository.GetUserByDoctorId(command.DoctorId.Value);
-            if (doctorHasAccount is not null)
-                return Result<UserResponseDTO>.Fail("Doctor already has acoount");
 
             var passwordHash =jWTService.GenerateHash(command.Password);
 

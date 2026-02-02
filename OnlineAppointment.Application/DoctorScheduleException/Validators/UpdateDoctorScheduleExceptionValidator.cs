@@ -22,7 +22,7 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Validators
                 return validationResult;
             }
 
-            if (instance.Id.HasValue && instance.Id.Value == Guid.Empty)
+            if (instance.Id == Guid.Empty)
                 validationResult.AddError("Id is invalid");
 
             if (instance.DoctorId.HasValue && instance.DoctorId.Value == Guid.Empty)

@@ -1,5 +1,4 @@
-﻿using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using OnlineAppointment.Application.Common.Results;
 using OnlineAppointment.Application.Doctors.Commands;
 using OnlineAppointment.Application.DoctorScheduleException.Queries;
@@ -10,13 +9,13 @@ using OnlineAppointment.Application.Specialties.Commands;
 using OnlineAppointment.Application.Specialties.DTOs;
 using OnlineAppointment.Application.Specialties.Queries;
 
-namespace OnlineAppointment.WebApi.Controllers.SuperAdmin
+namespace OnlineAppointment.WebApi.Controllers.Client
 {
     [ApiController]
-    [Route("api/superadmin/specialties")]
-    [ApiExplorerSettings(GroupName = "superAdmin")]
-    [Authorize(Roles = "SuperAdmin")]
-    public class Specialty(
+    [Route("api/client/specialties")]
+    [ApiExplorerSettings(GroupName = "client")]
+
+    public class SpecialtyController(
         ICommandHandler<ChangeSpecialtyStatusCommand,Result<SpecialtyResponseDTO>> changeStatus,
         ICommandHandler<CreateSpecialtyCommand,Result<SpecialtyResponseDTO>> createItem,
         ICommandHandler<UpdateSpecialtyCommand,Result<SpecialtyResponseDTO>> updateItem,
@@ -24,7 +23,7 @@ namespace OnlineAppointment.WebApi.Controllers.SuperAdmin
         IQueryHandler<GetSpecialtiesQuery,Result<List<SpecialtyResponseDTO>>> getItems
         ):ControllerBase
     {
-        [HttpPatch("change-status/{id:guid}")]
+        [HttpPatch("{id:int}")]
         public async Task<IActionResult> ChangeItemsAsync([FromRoute] int id, ChangeSpecialtyStatusCommand command)
         {
             command.Id = id;

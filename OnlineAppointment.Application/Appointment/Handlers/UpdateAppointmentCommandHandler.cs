@@ -3,6 +3,7 @@ using OnlineAppointment.Application.Appointment.DTOs;
 using OnlineAppointment.Application.Appointment.Mappers;
 using OnlineAppointment.Application.Common.Results;
 using OnlineAppointment.Application.Interfaces;
+using OnlineAppointment.Domain.Enums;
 using OnlineAppointment.Domain.Interfaces;
 using System;
 using System.Collections.Generic;
@@ -28,30 +29,49 @@ namespace OnlineAppointment.Application.Appointment.Handlers
             if (itemExist is null)
                 return Result<AppointmentResponseDTO>.Fail("Appointment not found", ErrorType.NotFound);
 
-            var exceptionExists = await doctorScheduleExceptionRepository.CheckDuplicateByDate(itemExist.DoctorId, command.Date);
-            if (exceptionExists is not null)
-                return Result<AppointmentResponseDTO>.Fail("Doctor is not working", ErrorType.Conflict);
-
             var workingHour = await doctorWorkingHourRepository.CheckingTheWorkingHourByDate(itemExist.DoctorId, command.Date);
             if (workingHour is null)
                 return Result<AppointmentResponseDTO>.Fail("Doctor is not working", ErrorType.Conflict);
 
-            var isOutsideWorkingHours = command.TimeFrom < workingHour.TimeFrom || command.TimeFrom.AddMinutes(workingHour.SlotMinutes) > workingHour.TimeTo;
+            var exceptionExists = await doctorScheduleExceptionRepository.CheckDuplicateByDate(itemExist.DoctorId, command.Date);
+
+            var dayStart = workingHour.TimeFrom;
+            var dayEnd = workingHour.TimeTo;
+
+            if (exceptionExists is not null)
+            {
+                if (exceptionExists.Type == ScheduleExceptionType.Cancelled)
+                    return Result<AppointmentResponseDTO>.Fail("Doctor is not working", ErrorType.Conflict);
+
+                if (exceptionExists.Type == ScheduleExceptionType.OverrideHours)
+                {
+                    dayStart = exceptionExists.TimeFrom.Value;
+                    dayEnd = exceptionExists.TimeTo.Value;
+                }
+            }
+
+            var appointmentEnd = command.TimeFrom.AddMinutes(workingHour.SlotMinutes);
+
+            var isOutsideWorkingHours = command.TimeFrom < workingHour.TimeFrom;
             if (isOutsideWorkingHours)
                 return Result<AppointmentResponseDTO>.Fail("Outside working hours", ErrorType.Conflict);
 
-            var overlapsBreak = command.TimeFrom < workingHour.BreakTimeTo && command.TimeFrom.AddMinutes(workingHour.SlotMinutes) > workingHour.BreakTimeFrom;
-            if (overlapsBreak)
-                return Result<AppointmentResponseDTO>.Fail("Overlaps break time", ErrorType.NotFound);
+            if (exceptionExists is null || exceptionExists.Type != ScheduleExceptionType.OverrideHours)
+            {
+                var overlapsBreak = command.TimeFrom < workingHour.BreakTimeTo && appointmentEnd > workingHour.BreakTimeFrom;
+                if (overlapsBreak)
+                    return Result<AppointmentResponseDTO>.Fail("Overlaps break time", ErrorType.Conflict);
+            }
 
-            var appointmentConflict = await appointmentRepository.AppointmentConflictAsync(command.ToEntity(workingHour.SlotMinutes));
+
+            var appointmentConflict = await appointmentRepository.AppointmentConflictAsync(command.ToEntity(workingHour.SlotMinutes),command.Id);
             if (appointmentConflict)
                 return Result<AppointmentResponseDTO>.Fail("Selected time is already booked", ErrorType.Conflict);
 
             var entity = command.ToEntity(workingHour.SlotMinutes);
 
             try { 
-            await appointmentRepository.UpdateItemAsync(command.ToEntity(workingHour.SlotMinutes));
+            await appointmentRepository.UpdateItemAsync(entity);
             await unitOfWork.SaveChanges();
             }
             catch (Exception ex)

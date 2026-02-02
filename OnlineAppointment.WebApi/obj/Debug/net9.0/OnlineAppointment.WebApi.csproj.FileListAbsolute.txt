@@ -145,4 +145,5 @@ C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.WebApi\bin\Debug\net9.
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.WebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.WebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.WebApi\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.WebApi\obj\Debug\net9.0\OnlineAppointment.WebApi.sourcelink.json
 C:\Users\user\Desktop\OnlineAppointment\OnlineAppointment.WebApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
