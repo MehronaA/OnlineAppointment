@@ -3,6 +3,34 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\OnlineAppointment\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\appointment\\handlers\\updateappointmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\appointment\\handlers\\updateappointmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\appointment\\handlers\\createappointmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\appointment\\handlers\\createappointmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\validators\\createuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\validators\\createuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\handlers\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\handlers\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\validators\\updateuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\validators\\updateuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\doctorspecialty\\handlers\\deletedoctorspecialycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\doctorspecialty\\handlers\\deletedoctorspecialycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -163,20 +191,12 @@
       "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\auth\\handlers\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\appointment\\handlers\\updateappointmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\appointment\\handlers\\updateappointmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\appointment\\handlers\\getappontmetnbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\appointment\\handlers\\getappontmetnbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\appointment\\handlers\\getappointmentbydoctoridqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\appointment\\handlers\\getappointmentbydoctoridqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\appointment\\handlers\\createappointmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\appointment\\handlers\\createappointmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\appointment\\handlers\\changeappointmentstatuscommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -309,14 +329,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\doctorworkinghour\\validators\\createdoctorworkinghourvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\doctorworkinghour\\validators\\createdoctorworkinghourvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\handlers\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\handlers\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\validators\\createuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\validators\\createuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\auth\\validators\\logincommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -467,10 +479,6 @@
       "RelativeMoniker": "D:0:0:{E28E2321-89E4-4D1A-9DB3-38284D0C88EF}|OnlineAppointment.Domain\\OnlineAppointment.Domain.csproj|solutionrelative:onlineappointment.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\handlers\\getuserqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\handlers\\getuserqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -485,14 +493,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\auth\\commands\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\auth\\commands\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\validators\\updateuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\validators\\updateuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.application\\admin\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{29B099F9-627A-4E93-9E60-B6481E098848}|OnlineAppointment.Application\\OnlineAppointment.Application.csproj|solutionrelative:onlineappointment.application\\admin\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{89A74EEA-F616-419A-9FB0-772F0E1A184E}|OnlineAppointment.Infrastructure\\OnlineAppointment.Infrastructure.csproj|c:\\users\\user\\desktop\\onlineappointment\\onlineappointment.infrastructure\\migrations\\20260128095142_check.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -774,76 +774,102 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "JWTRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\JWTRepository.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\JWTRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\JWTRepository.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\JWTRepository.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAAABMAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T11:25:04.721Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "SpecialtyRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\SpecialtyRepository.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\SpecialtyRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\SpecialtyRepository.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\SpecialtyRepository.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-19T12:59:00.09Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UnitOfWork.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UnitOfWork.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UnitOfWork.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UnitOfWork.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UnitOfWork.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T08:52:09.184Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAA6AAAAAAAAAA==",
+              "Title": "CreateUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Validators\\CreateUserValidator.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Validators\\CreateUserValidator.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Validators\\CreateUserValidator.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Validators\\CreateUserValidator.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwBgAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-19T12:59:20.516Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DeleteDoctorScheduleExceptionCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\DeleteDoctorScheduleExceptionCommandHandler.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\DeleteDoctorScheduleExceptionCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\DeleteDoctorScheduleExceptionCommandHandler.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\DeleteDoctorScheduleExceptionCommandHandler.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-23T13:11:21.296Z",
+              "WhenOpened": "2026-01-26T11:07:38.858Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UpdateAppointmentCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\UpdateAppointmentCommandHandler.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Handlers\\UpdateAppointmentCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\UpdateAppointmentCommandHandler.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Handlers\\UpdateAppointmentCommandHandler.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAowE4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T19:49:41.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\UpdateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Handlers\\UpdateUserCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\UpdateUserCommandHandler.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Handlers\\UpdateUserCommandHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:14:24.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateAppointmentCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\CreateAppointmentCommandHandler.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Handlers\\CreateAppointmentCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\CreateAppointmentCommandHandler.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Handlers\\CreateAppointmentCommandHandler.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowFEAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T19:49:19.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Commands\\UpdateUserCommand.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Commands\\UpdateUserCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Commands\\UpdateUserCommand.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Commands\\UpdateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T21:25:42.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Validators\\UpdateUserValidator.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Validators\\UpdateUserValidator.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Validators\\UpdateUserValidator.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Validators\\UpdateUserValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:47:04.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Commands\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Commands\\CreateUserCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Commands\\CreateUserCommand.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Commands\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T21:24:30.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "DeleteDoctorSpecialyCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorSpecialty\\Handlers\\DeleteDoctorSpecialyCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorSpecialty\\Handlers\\DeleteDoctorSpecialyCommandHandler.cs",
@@ -856,133 +882,63 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "DoctorWorkingHourRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorWorkingHourRepository.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorWorkingHourRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorWorkingHourRepository.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorWorkingHourRepository.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwCwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-19T13:00:45.443Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "DoctorSpecialtyRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorSpecialtyRepository.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorSpecialtyRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorSpecialtyRepository.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorSpecialtyRepository.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-19T12:58:47.966Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "DoctorScheduleExceptionRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorScheduleExceptionRepository.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorScheduleExceptionRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorScheduleExceptionRepository.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorScheduleExceptionRepository.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwCQAAAA3AAAAAAAAAA==",
+              "Title": "DeleteDoctorScheduleExceptionCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\DeleteDoctorScheduleExceptionCommandHandler.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\DeleteDoctorScheduleExceptionCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\DeleteDoctorScheduleExceptionCommandHandler.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\DeleteDoctorScheduleExceptionCommandHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-19T13:00:19.606Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-23T13:11:21.296Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "DoctorRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorRepository.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorRepository.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorRepository.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwB0AAAAlAAAAAAAAAA==",
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-19T12:58:03.119Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-19T12:59:20.516Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "AppointmentRepository.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\AppointmentRepository.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\AppointmentRepository.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\AppointmentRepository.cs",
-              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\AppointmentRepository.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAYwC0AAAAlAAAAAAAAAA==",
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-19T12:59:38.213Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T08:52:09.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SpecialtyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\SpecialtyRepository.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\SpecialtyRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\SpecialtyRepository.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\SpecialtyRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:59:00.09Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "ChangeAppoinmentStatusCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Commands\\ChangeAppoinmentStatusCommand.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Commands\\ChangeAppoinmentStatusCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Commands\\ChangeAppoinmentStatusCommand.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Commands\\ChangeAppoinmentStatusCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Title": "JWTRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\JWTRepository.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\JWTRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\JWTRepository.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\JWTRepository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAABMAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T21:02:15.164Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "DependencyInjections.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DependencyInjections.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\DependencyInjections.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DependencyInjections.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\DependencyInjections.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAowFUAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T12:53:46.741Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "AppointmentController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Admin\\AppointmentController.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Admin\\AppointmentController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Admin\\AppointmentController.cs",
-              "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\Admin\\AppointmentController.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCgAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T12:51:06.761Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AppointmentController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AppointmentController.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AppointmentController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AppointmentController.cs",
-              "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AppointmentController.cs",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAgwEkAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T12:50:36.575Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "AppointmentController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Client\\AppointmentController.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Client\\AppointmentController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Client\\AppointmentController.cs",
-              "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\Client\\AppointmentController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T13:28:44.343Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-26T11:25:04.721Z"
             },
             {
               "$type": "Bookmark",
@@ -990,7 +946,127 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
+              "Title": "DoctorWorkingHourRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorWorkingHourRepository.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorWorkingHourRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorWorkingHourRepository.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorWorkingHourRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:00:45.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DoctorSpecialtyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorSpecialtyRepository.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorSpecialtyRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorSpecialtyRepository.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorSpecialtyRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:58:47.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DoctorScheduleExceptionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorScheduleExceptionRepository.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorScheduleExceptionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorScheduleExceptionRepository.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorScheduleExceptionRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:00:19.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorRepository.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorRepository.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\DoctorRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:58:03.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\AppointmentRepository.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\AppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Repositories\\AppointmentRepository.cs",
+              "RelativeToolTip": "OnlineAppointment.Infrastructure\\Persistance\\Repositories\\AppointmentRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwC0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:59:38.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChangeAppoinmentStatusCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Commands\\ChangeAppoinmentStatusCommand.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Commands\\ChangeAppoinmentStatusCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Commands\\ChangeAppoinmentStatusCommand.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Commands\\ChangeAppoinmentStatusCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T21:02:15.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DependencyInjections.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DependencyInjections.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.Application\\DependencyInjections.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DependencyInjections.cs",
+              "RelativeToolTip": "OnlineAppointment.Application\\DependencyInjections.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAowFUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T12:53:46.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Admin\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Admin\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Admin\\AppointmentController.cs",
+              "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\Admin\\AppointmentController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T12:51:06.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AppointmentController.cs",
+              "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AppointmentController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwEkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T12:50:36.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Client\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Client\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Client\\AppointmentController.cs",
+              "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\Client\\AppointmentController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:28:44.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "CreateAppointmentCommand.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Commands\\CreateAppointmentCommand.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Commands\\CreateAppointmentCommand.cs",
@@ -998,12 +1074,11 @@
               "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Commands\\CreateAppointmentCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-23T13:42:03.111Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-23T13:42:03.111Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 21,
               "Title": "GetSlotsByDoctorIdAndDateQuery.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Queries\\GetSlotsByDoctorIdAndDateQuery.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Queries\\GetSlotsByDoctorIdAndDateQuery.cs",
@@ -1011,12 +1086,11 @@
               "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Queries\\GetSlotsByDoctorIdAndDateQuery.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T12:55:40.436Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T12:55:40.436Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 24,
               "Title": "DoctorController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Client\\DoctorController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Client\\DoctorController.cs",
@@ -1024,12 +1098,11 @@
               "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\Client\\DoctorController.cs",
               "ViewState": "AgIAABwAAAAAAAAAAAAQwCsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T13:37:46.157Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T13:37:46.157Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 22,
               "Title": "GetSlotsByDoctorIdAndDateQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\GetSlotsByDoctorIdAndDateQueryHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Handlers\\GetSlotsByDoctorIdAndDateQueryHandler.cs",
@@ -1037,12 +1110,11 @@
               "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Handlers\\GetSlotsByDoctorIdAndDateQueryHandler.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T12:59:12Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T12:59:12Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 27,
               "Title": "SlotResponseDTO.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\DTOs\\SlotResponseDTO.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\DTOs\\SlotResponseDTO.cs",
@@ -1050,12 +1122,11 @@
               "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\DTOs\\SlotResponseDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T12:56:13.119Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T12:56:13.119Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 28,
               "Title": "AppointmentMapper.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Mappers\\AppointmentMapper.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Mappers\\AppointmentMapper.cs",
@@ -1063,12 +1134,11 @@
               "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Mappers\\AppointmentMapper.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T19:37:03.892Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T19:37:03.892Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 29,
               "Title": "IDoctorScheduleExceptionRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Interfaces\\IDoctorScheduleExceptionRepository.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Interfaces\\IDoctorScheduleExceptionRepository.cs",
@@ -1076,12 +1146,11 @@
               "RelativeToolTip": "OnlineAppointment.Domain\\Interfaces\\IDoctorScheduleExceptionRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T12:39:41.204Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T12:39:41.204Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 30,
               "Title": "IDoctorWorkingHourRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Interfaces\\IDoctorWorkingHourRepository.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Interfaces\\IDoctorWorkingHourRepository.cs",
@@ -1089,12 +1158,11 @@
               "RelativeToolTip": "OnlineAppointment.Domain\\Interfaces\\IDoctorWorkingHourRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-19T12:38:49.439Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-19T12:38:49.439Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 31,
               "Title": "ChangeStatus.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\Test\\Appointment\\ChangeStatus.cs",
               "RelativeDocumentMoniker": "Test\\Appointment\\ChangeStatus.cs",
@@ -1102,8 +1170,7 @@
               "RelativeToolTip": "Test\\Appointment\\ChangeStatus.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T12:30:16.463Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T12:30:16.463Z"
             },
             {
               "$type": "Document",
@@ -1119,7 +1186,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 33,
               "Title": "DeleteDoctorWorkingHourCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorWorkingHour\\Handlers\\DeleteDoctorWorkingHourCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorWorkingHour\\Handlers\\DeleteDoctorWorkingHourCommandHandler.cs",
@@ -1131,7 +1198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 34,
               "Title": "UpdateDoctorWorkingHourCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorWorkingHour\\Handlers\\UpdateDoctorWorkingHourCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorWorkingHour\\Handlers\\UpdateDoctorWorkingHourCommandHandler.cs",
@@ -1143,7 +1210,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 35,
               "Title": "ChangeSpecilatyStatusCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Specialties\\Handlers\\ChangeSpecilatyStatusCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Specialties\\Handlers\\ChangeSpecilatyStatusCommandHandler.cs",
@@ -1155,7 +1222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 36,
               "Title": "UpdateSpecialtyCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Specialties\\Handlers\\UpdateSpecialtyCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Specialties\\Handlers\\UpdateSpecialtyCommandHandler.cs",
@@ -1167,7 +1234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 37,
               "Title": "CreateDoctorWorkingHourCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorWorkingHour\\Handlers\\CreateDoctorWorkingHourCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorWorkingHour\\Handlers\\CreateDoctorWorkingHourCommandHandler.cs",
@@ -1179,7 +1246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 38,
               "Title": "CreateSpecialtyCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Specialties\\Handlers\\CreateSpecialtyCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Specialties\\Handlers\\CreateSpecialtyCommandHandler.cs",
@@ -1187,12 +1254,11 @@
               "RelativeToolTip": "OnlineAppointment.Application\\Specialties\\Handlers\\CreateSpecialtyCommandHandler.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAIBQwCAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T13:37:10.516Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T13:37:10.516Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 39,
               "Title": "ChangeDoctorWorkingHourStatusCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorWorkingHour\\Handlers\\ChangeDoctorWorkingHourStatusCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorWorkingHour\\Handlers\\ChangeDoctorWorkingHourStatusCommandHandler.cs",
@@ -1204,7 +1270,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 40,
               "Title": "CreateDoctorSpecialtyCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorSpecialty\\Handlers\\CreateDoctorSpecialtyCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorSpecialty\\Handlers\\CreateDoctorSpecialtyCommandHandler.cs",
@@ -1216,7 +1282,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 41,
               "Title": "UpdateDoctorScheduleExceptionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\UpdateDoctorScheduleExceptionCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\UpdateDoctorScheduleExceptionCommandHandler.cs",
@@ -1228,7 +1294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 42,
               "Title": "CreateDoctorScheduleExceptionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\CreateDoctorScheduleExceptionCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Handlers\\CreateDoctorScheduleExceptionCommandHandler.cs",
@@ -1240,7 +1306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 43,
               "Title": "UpdateDoctorCommanHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Doctors\\Handlers\\UpdateDoctorCommanHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Doctors\\Handlers\\UpdateDoctorCommanHandler.cs",
@@ -1252,7 +1318,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 44,
               "Title": "CreateDoctorCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Doctors\\Handlers\\CreateDoctorCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Doctors\\Handlers\\CreateDoctorCommandHandler.cs",
@@ -1264,7 +1330,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 45,
               "Title": "ChangeDoctorsStatusCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Doctors\\Handlers\\ChangeDoctorsStatusCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Doctors\\Handlers\\ChangeDoctorsStatusCommandHandler.cs",
@@ -1276,7 +1342,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 46,
               "Title": "LoginCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Auth\\Handlers\\LoginCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Auth\\Handlers\\LoginCommandHandler.cs",
@@ -1288,19 +1354,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "UpdateAppointmentCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\UpdateAppointmentCommandHandler.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Handlers\\UpdateAppointmentCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\UpdateAppointmentCommandHandler.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Handlers\\UpdateAppointmentCommandHandler.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAQwEsAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T19:49:41.047Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 47,
               "Title": "GetAppontmetnByIdQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\GetAppontmetnByIdQueryHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Handlers\\GetAppontmetnByIdQueryHandler.cs",
@@ -1312,7 +1366,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 48,
               "Title": "GetAppointmentByDoctorIdQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\GetAppointmentByDoctorIdQueryHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Handlers\\GetAppointmentByDoctorIdQueryHandler.cs",
@@ -1324,19 +1378,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "CreateAppointmentCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\CreateAppointmentCommandHandler.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Handlers\\CreateAppointmentCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\CreateAppointmentCommandHandler.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\Appointment\\Handlers\\CreateAppointmentCommandHandler.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAqwFgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T19:49:19.184Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 49,
               "Title": "ChangeAppointmentStatusCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Handlers\\ChangeAppointmentStatusCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Handlers\\ChangeAppointmentStatusCommandHandler.cs",
@@ -1348,7 +1390,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 50,
               "Title": "DoctorResponseDTO.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Doctors\\DTOs\\DoctorResponseDTO.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Doctors\\DTOs\\DoctorResponseDTO.cs",
@@ -1360,7 +1402,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 51,
               "Title": "DoctorController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorController.cs",
@@ -1368,12 +1410,11 @@
               "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorController.cs",
               "ViewState": "AgIAAEoAAAAAAAAAAAAewF0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T14:17:38.773Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T14:17:38.773Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 52,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AuthController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AuthController.cs",
@@ -1381,12 +1422,11 @@
               "RelativeToolTip": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\AuthController.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAIBJwB0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T12:56:05.433Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T12:56:05.433Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 53,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\appsettings.json",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\appsettings.json",
@@ -1398,7 +1438,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 54,
               "Title": "JWTSettings.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Auth\\JWTSettings.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Auth\\JWTSettings.cs",
@@ -1410,7 +1450,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 55,
               "Title": "AuthConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Extensions\\AuthConfiguration.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Extensions\\AuthConfiguration.cs",
@@ -1422,7 +1462,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 56,
               "Title": "DoctorScheduleExceptionController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Admin\\DoctorScheduleExceptionController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Admin\\DoctorScheduleExceptionController.cs",
@@ -1434,7 +1474,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 57,
               "Title": "DoctorController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Admin\\DoctorController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Admin\\DoctorController.cs",
@@ -1446,7 +1486,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 58,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Admin\\AuthController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Admin\\AuthController.cs",
@@ -1458,7 +1498,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 59,
               "Title": "UserConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\EntityConfigurations\\UserConfiguration.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\EntityConfigurations\\UserConfiguration.cs",
@@ -1470,7 +1510,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 60,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Interfaces\\IUserRepository.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Interfaces\\IUserRepository.cs",
@@ -1482,7 +1522,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 61,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\ApplicationDbContext.cs",
@@ -1494,7 +1534,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 62,
               "Title": "DoctorsConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\EntityConfigurations\\DoctorsConfiguration.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\EntityConfigurations\\DoctorsConfiguration.cs",
@@ -1506,7 +1546,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 63,
               "Title": "20260128121648_AddedNullableFieldDoctorIdToTableUser.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Migrations\\20260128121648_AddedNullableFieldDoctorIdToTableUser.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Migrations\\20260128121648_AddedNullableFieldDoctorIdToTableUser.cs",
@@ -1518,7 +1558,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 64,
               "Title": "20260129143117_ChangedTablesName.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Migrations\\20260129143117_ChangedTablesName.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Migrations\\20260129143117_ChangedTablesName.cs",
@@ -1530,7 +1570,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 65,
               "Title": "DefaultSuperAdmin.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\Seeds\\DefaultSuperAdmin.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\Seeds\\DefaultSuperAdmin.cs",
@@ -1542,7 +1582,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 66,
               "Title": "DeleteUserCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\DeleteUserCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Handlers\\DeleteUserCommandHandler.cs",
@@ -1554,7 +1594,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 67,
               "Title": "CreateDoctorScheduleExceptionValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Validators\\CreateDoctorScheduleExceptionValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Validators\\CreateDoctorScheduleExceptionValidator.cs",
@@ -1566,7 +1606,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 68,
               "Title": "CreateUserCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\CreateUserCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Handlers\\CreateUserCommandHandler.cs",
@@ -1578,7 +1618,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 69,
               "Title": "ChangeUserStatusCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\ChangeUserStatusCommandHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Handlers\\ChangeUserStatusCommandHandler.cs",
@@ -1590,7 +1630,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 70,
               "Title": "UpdateDoctorScheduleExceptionValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Validators\\UpdateDoctorScheduleExceptionValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Validators\\UpdateDoctorScheduleExceptionValidator.cs",
@@ -1602,7 +1642,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 71,
               "Title": "UpdateDoctorScheduleExceptionCommand.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Commands\\UpdateDoctorScheduleExceptionCommand.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Commands\\UpdateDoctorScheduleExceptionCommand.cs",
@@ -1614,7 +1654,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 72,
               "Title": "DoctorScheduleExceptionMapper.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Mappers\\DoctorScheduleExceptionMapper.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Mappers\\DoctorScheduleExceptionMapper.cs",
@@ -1626,7 +1666,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 73,
               "Title": "DoctorScheduleExceptions.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Entities\\DoctorScheduleExceptions.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Entities\\DoctorScheduleExceptions.cs",
@@ -1638,7 +1678,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 74,
               "Title": "ConnectionConfigurations.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Extensions\\ConnectionConfigurations.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Extensions\\ConnectionConfigurations.cs",
@@ -1650,7 +1690,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 75,
               "Title": "DeleteDoctorSpecialtyCommand.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorSpecialty\\Commands\\DeleteDoctorSpecialtyCommand.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorSpecialty\\Commands\\DeleteDoctorSpecialtyCommand.cs",
@@ -1662,7 +1702,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 76,
               "Title": "DoctorSpecilatyController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorSpecilatyController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorSpecilatyController.cs",
@@ -1674,7 +1714,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 77,
               "Title": "SpecialtyController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\SpecialtyController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\SpecialtyController.cs",
@@ -1686,7 +1726,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 78,
               "Title": "UpdateAppointmentValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Validators\\UpdateAppointmentValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Validators\\UpdateAppointmentValidator.cs",
@@ -1698,7 +1738,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 79,
               "Title": "CreateAppointmentValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Validators\\CreateAppointmentValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Validators\\CreateAppointmentValidator.cs",
@@ -1710,7 +1750,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 80,
               "Title": "ISpecialtyRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Interfaces\\ISpecialtyRepository.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Interfaces\\ISpecialtyRepository.cs",
@@ -1722,7 +1762,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 81,
               "Title": "CreateDoctorWorkingHourValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorWorkingHour\\Validators\\CreateDoctorWorkingHourValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorWorkingHour\\Validators\\CreateDoctorWorkingHourValidator.cs",
@@ -1734,31 +1774,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
-              "Title": "UpdateUserCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\UpdateUserCommandHandler.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Handlers\\UpdateUserCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\UpdateUserCommandHandler.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Handlers\\UpdateUserCommandHandler.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBYAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T11:14:24.033Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 78,
-              "Title": "CreateUserValidator.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Validators\\CreateUserValidator.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Validators\\CreateUserValidator.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Validators\\CreateUserValidator.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Validators\\CreateUserValidator.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBgAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T11:07:38.858Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 82,
               "Title": "LoginCommandValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Auth\\Validators\\LoginCommandValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Auth\\Validators\\LoginCommandValidator.cs",
@@ -1770,7 +1786,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 83,
               "Title": "Appointments.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Entities\\Appointments.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Entities\\Appointments.cs",
@@ -1782,7 +1798,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 84,
               "Title": "Doctors.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Entities\\Doctors.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Entities\\Doctors.cs",
@@ -1794,7 +1810,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 85,
               "Title": "IAppointmentRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Interfaces\\IAppointmentRepository.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Interfaces\\IAppointmentRepository.cs",
@@ -1806,7 +1822,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 86,
               "Title": "AppointmentsConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\Persistance\\EntityConfigurations\\AppointmentsConfiguration.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\Persistance\\EntityConfigurations\\AppointmentsConfiguration.cs",
@@ -1818,7 +1834,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 32,
               "Title": ".gitignore",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\.gitignore",
               "RelativeDocumentMoniker": ".gitignore",
@@ -1830,7 +1846,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
+              "DocumentIndex": 87,
               "Title": "GetUserByIdQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\GetUserByIdQueryHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Handlers\\GetUserByIdQueryHandler.cs",
@@ -1842,7 +1858,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 85,
+              "DocumentIndex": 88,
               "Title": "CreateDoctorScheduleExceptionCommand.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorScheduleException\\Commands\\CreateDoctorScheduleExceptionCommand.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorScheduleException\\Commands\\CreateDoctorScheduleExceptionCommand.cs",
@@ -1854,7 +1870,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 86,
+              "DocumentIndex": 89,
               "Title": "UserMapper.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Mappers\\UserMapper.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Mappers\\UserMapper.cs",
@@ -1866,7 +1882,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 87,
+              "DocumentIndex": 90,
               "Title": "UserResponseDTO.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\DTOs\\UserResponseDTO.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\DTOs\\UserResponseDTO.cs",
@@ -1878,7 +1894,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 88,
+              "DocumentIndex": 91,
               "Title": "UserController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\UserController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\UserController.cs",
@@ -1890,7 +1906,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 92,
               "Title": "AppointmentStatus.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Enums\\AppointmentStatus.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Enums\\AppointmentStatus.cs",
@@ -1902,7 +1918,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 93,
               "Title": "ScheduleExceptionType.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Enums\\ScheduleExceptionType.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Enums\\ScheduleExceptionType.cs",
@@ -1914,7 +1930,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 94,
               "Title": "DoctorWorkingHourController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorWorkingHourController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorWorkingHourController.cs",
@@ -1926,7 +1942,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 92,
+              "DocumentIndex": 95,
               "Title": "DoctorScheduleExceptionController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorScheduleExceptionController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\SuperAdmin\\DoctorScheduleExceptionController.cs",
@@ -1938,7 +1954,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 93,
+              "DocumentIndex": 96,
               "Title": "SpecialtyController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Client\\SpecialtyController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Client\\SpecialtyController.cs",
@@ -1950,7 +1966,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 94,
+              "DocumentIndex": 97,
               "Title": "DoctorWorkingHourController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Controllers\\Admin\\DoctorWorkingHourController.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Controllers\\Admin\\DoctorWorkingHourController.cs",
@@ -1962,7 +1978,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 95,
+              "DocumentIndex": 98,
               "Title": "OnlineAppointment.WebApi.csproj",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\OnlineAppointment.WebApi.csproj",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\OnlineAppointment.WebApi.csproj",
@@ -1974,7 +1990,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 96,
+              "DocumentIndex": 99,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Program.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Program.cs",
@@ -1986,7 +2002,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 97,
+              "DocumentIndex": 100,
               "Title": "SwaggerConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.WebApi\\Extensions\\SwaggerConfiguration.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.WebApi\\Extensions\\SwaggerConfiguration.cs",
@@ -1998,7 +2014,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 98,
+              "DocumentIndex": 101,
               "Title": "SpecialtyMapper.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Specialties\\Mappers\\SpecialtyMapper.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Specialties\\Mappers\\SpecialtyMapper.cs",
@@ -2010,7 +2026,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 99,
+              "DocumentIndex": 102,
               "Title": "DoctorWorkingHourMapper.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorWorkingHour\\Mappers\\DoctorWorkingHourMapper.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorWorkingHour\\Mappers\\DoctorWorkingHourMapper.cs",
@@ -2018,12 +2034,11 @@
               "RelativeToolTip": "OnlineAppointment.Application\\DoctorWorkingHour\\Mappers\\DoctorWorkingHourMapper.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAABRwDsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-22T12:01:04.165Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-22T12:01:04.165Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 100,
+              "DocumentIndex": 103,
               "Title": "DoctorSpecialtyMapper.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorSpecialty\\Mappers\\DoctorSpecialtyMapper.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorSpecialty\\Mappers\\DoctorSpecialtyMapper.cs",
@@ -2035,7 +2050,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 101,
+              "DocumentIndex": 104,
               "Title": "DoctorMapper.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Doctors\\Mappers\\DoctorMapper.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Doctors\\Mappers\\DoctorMapper.cs",
@@ -2047,7 +2062,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 102,
+              "DocumentIndex": 105,
               "Title": "DoctorWorkingHours.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Entities\\DoctorWorkingHours.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Entities\\DoctorWorkingHours.cs",
@@ -2059,7 +2074,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 103,
+              "DocumentIndex": 106,
               "Title": "UpdateCommandValidatior.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Specialties\\Validators\\UpdateCommandValidatior.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Specialties\\Validators\\UpdateCommandValidatior.cs",
@@ -2071,7 +2086,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 104,
+              "DocumentIndex": 107,
               "Title": "CreateSpecialtyCommandValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Specialties\\Validators\\CreateSpecialtyCommandValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Specialties\\Validators\\CreateSpecialtyCommandValidator.cs",
@@ -2083,7 +2098,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 105,
+              "DocumentIndex": 108,
               "Title": "UpdateDoctorWorkingHourValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorWorkingHour\\Validators\\UpdateDoctorWorkingHourValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorWorkingHour\\Validators\\UpdateDoctorWorkingHourValidator.cs",
@@ -2095,7 +2110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 106,
+              "DocumentIndex": 109,
               "Title": "CreateDoctorSpecialtyValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorSpecialty\\Validator\\CreateDoctorSpecialtyValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorSpecialty\\Validator\\CreateDoctorSpecialtyValidator.cs",
@@ -2107,7 +2122,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 107,
+              "DocumentIndex": 110,
               "Title": "CreateDoctorCommandValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Doctors\\Validators\\CreateDoctorCommandValidator.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Doctors\\Validators\\CreateDoctorCommandValidator.cs",
@@ -2119,7 +2134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 108,
+              "DocumentIndex": 111,
               "Title": "UpdateDoctorWorkingHourCommand.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\DoctorWorkingHour\\Command\\UpdateDoctorWorkingHourCommand.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\DoctorWorkingHour\\Command\\UpdateDoctorWorkingHourCommand.cs",
@@ -2131,7 +2146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 109,
+              "DocumentIndex": 112,
               "Title": "UpdateDoctorCommand.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Doctors\\Commands\\UpdateDoctorCommand.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Doctors\\Commands\\UpdateDoctorCommand.cs",
@@ -2143,7 +2158,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 110,
+              "DocumentIndex": 113,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Infrastructure\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Infrastructure\\DependencyInjection.cs",
@@ -2155,7 +2170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 111,
+              "DocumentIndex": 114,
               "Title": "IDoctorSpecialtyRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Interfaces\\IDoctorSpecialtyRepository.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Interfaces\\IDoctorSpecialtyRepository.cs",
@@ -2167,7 +2182,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 112,
+              "DocumentIndex": 115,
               "Title": "IDoctorRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Interfaces\\IDoctorRepository.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Interfaces\\IDoctorRepository.cs",
@@ -2179,7 +2194,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 113,
+              "DocumentIndex": 116,
               "Title": "IUnitOfWork.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Interfaces\\IUnitOfWork.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Interfaces\\IUnitOfWork.cs",
@@ -2191,7 +2206,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 114,
+              "DocumentIndex": 117,
               "Title": "GetAppointmentsByDoctorIdQuery.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Appointment\\Queries\\GetAppointmentsByDoctorIdQuery.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Appointment\\Queries\\GetAppointmentsByDoctorIdQuery.cs",
@@ -2203,7 +2218,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 115,
+              "DocumentIndex": 118,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Entities\\User.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Entities\\User.cs",
@@ -2215,19 +2230,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 116,
-              "Title": "CreateUserCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Commands\\CreateUserCommand.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Commands\\CreateUserCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Commands\\CreateUserCommand.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Commands\\CreateUserCommand.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAApwBIAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T21:24:30.775Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 117,
+              "DocumentIndex": 119,
               "Title": "GetUserQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Handlers\\GetUserQueryHandler.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Handlers\\GetUserQueryHandler.cs",
@@ -2239,7 +2242,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 118,
+              "DocumentIndex": 120,
               "Title": "AdminStatus.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Domain\\Enums\\AdminStatus.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Domain\\Enums\\AdminStatus.cs",
@@ -2251,7 +2254,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 119,
+              "DocumentIndex": 121,
               "Title": "IJWTService.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Interfaces\\IJWTService.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Interfaces\\IJWTService.cs",
@@ -2263,7 +2266,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 120,
+              "DocumentIndex": 122,
               "Title": "LoginCommand.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Auth\\Commands\\LoginCommand.cs",
               "RelativeDocumentMoniker": "OnlineAppointment.Application\\Auth\\Commands\\LoginCommand.cs",
@@ -2272,30 +2275,6 @@
               "ViewState": "AgIAAAYAAAAAAAAAAAAuwAoAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-28T12:38:28.023Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 121,
-              "Title": "UpdateUserValidator.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Validators\\UpdateUserValidator.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Validators\\UpdateUserValidator.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Validators\\UpdateUserValidator.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Validators\\UpdateUserValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-26T11:47:04.753Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 122,
-              "Title": "UpdateUserCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Commands\\UpdateUserCommand.cs",
-              "RelativeDocumentMoniker": "OnlineAppointment.Application\\Admin\\Commands\\UpdateUserCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\OnlineAppointment\\OnlineAppointment.Application\\Admin\\Commands\\UpdateUserCommand.cs",
-              "RelativeToolTip": "OnlineAppointment.Application\\Admin\\Commands\\UpdateUserCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T21:25:42.203Z"
             },
             {
               "$type": "Document",

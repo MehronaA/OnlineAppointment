@@ -14,7 +14,7 @@ using System.Threading.Tasks;
 
 namespace OnlineAppointment.Application.DoctorScheduleException.Handlers
 {
-    internal class CreateDoctorScheduleExceptionCommandHandler(IDoctorScheduleExceptionRepository doctorScheduleExceptionRepository,
+    public class CreateDoctorScheduleExceptionCommandHandler(IDoctorScheduleExceptionRepository doctorScheduleExceptionRepository,
         IDoctorRepository doctorRepository,
         IDoctorWorkingHourRepository doctorWorkingHourRepository,
         IValidator<CreateDoctorScheduleExceptionCommand> validator, IUnitOfWork unitOfWork)
@@ -42,20 +42,18 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Handlers
                 {
                     await doctorScheduleExceptionRepository.CreateItemAsync(cancelledEntity);
                     await unitOfWork.SaveChanges();
+                    return Result<DoctorScheduleExceptionResponseDTO>.Ok(cancelledEntity.ToDTO());
                 }
                 catch
                 {
                     return Result<DoctorScheduleExceptionResponseDTO>.Fail("Internal server error", ErrorType.Internal);
                 }
 
-                return Result<DoctorScheduleExceptionResponseDTO>.Ok(cancelledEntity.ToDTO());
             }
 
             var workingHour = await doctorWorkingHourRepository.CheckingTheWorkingHourByDate(command.DoctorId, command.Date);
             if (workingHour is null)
-            {
                 return Result<DoctorScheduleExceptionResponseDTO>.Fail("Doctor has no working hours for that date", ErrorType.Conflict);
-            }
 
             var isOutsideWorkingHours =
                 command.TimeFrom < workingHour.TimeFrom ||
@@ -87,6 +85,6 @@ namespace OnlineAppointment.Application.DoctorScheduleException.Handlers
 
 
         }
-        }
     }
+}
 
